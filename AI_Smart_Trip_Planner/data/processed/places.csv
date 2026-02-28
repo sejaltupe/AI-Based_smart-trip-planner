@@ -1,0 +1,19 @@
+place_id,place_name,city,category,rating,avg_time_spent,entry_fee,image_path
+1,Gateway of India,Mumbai,History,4.6,2,50,gateway.jpg
+2,Marine Drive,Mumbai,Nature,4.5,1.5,0,marine.jpg
+3,Juhu Beach,Mumbai,Beach,4.3,2,0,juhu.jpg
+4,Elephanta Caves,Mumbai,History,4.4,3,40,elephanta.jpg
+5,Haji Ali Dargah,Mumbai,History,4.5,2,0,haji_ali.jpg
+6,Siddhivinayak Temple,Mumbai,History,4.7,1.5,0,siddhivinayak.jpg
+7,Colaba Causeway,Mumbai,Shopping,4.3,2,0,colaba.jpg
+8,Sanjay Gandhi National Park,Mumbai,Nature,4.6,3,50,sgnp.jpg
+9,Bandra Fort,Mumbai,History,4.4,1.5,0,bandra_fort.jpg
+10,Chowpatty Beach,Mumbai,Beach,4.2,2,0,chowpatty.jpg
+11,Film City,Mumbai,Adventure,4.3,3,500,film_city.jpg
+12,Shaniwar Wada,Pune,History,4.5,2,50,shaniwar.jpg
+13,Aga Khan Palace,Pune,History,4.6,2,25,aga_khan.jpg
+14,Sinhagad Fort,Pune,Adventure,4.7,4,100,sinhagad.jpg
+15,Khadakwasla Dam,Pune,Nature,4.5,2,0,khadakwasla.jpg
+16,Okayama Garden,Pune,Nature,4.4,1.5,10,okayama.jpg
+17,FC Road,Pune,Food,4.6,2,0,fc_road.jpg
+18,Pashan Lake,Pune,Nature,4.3,2,0,pashan.jpg
